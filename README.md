@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou David Hadrianus
 
-Desenvolvedor full-stack apaixonado por tecnologia, com experiência em **Python, PHP, JavaScript e Flutter**.  
-Gosto de criar soluções escaláveis, eficientes e modernas, sempre seguindo boas práticas e padrões de arquitetura.
+Sou desenvolvedor full-stack com experiência em **Python, PHP, JavaScript e Flutter**.  
+Apaixonado por criar soluções escaláveis e modernas, sempre seguindo boas práticas e padrões de arquitetura.
 
 ---
 
@@ -56,8 +56,12 @@ Gosto de criar soluções escaláveis, eficientes e modernas, sempre seguindo bo
 
 ## 📊 Estatísticas do GitHub
 
-![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=davidhadrianus&show_icons=true&theme=radical&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=davidhadrianus&layout=compact&theme=radical)
+![David's GitHub stats](https://github-readme-stats.vercel.app/api?username=davidhadrianus&show_icons=true&theme=radical&count_private=true)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=davidhadrianus&layout=compact&theme=radical)  
+
+![David's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=davidhadrianus&theme=radical)  
+
+![David's GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=davidhadrianus&theme=react-dark&area=true)
 
 ---
 
